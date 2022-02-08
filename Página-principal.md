@@ -28,13 +28,9 @@
 ## Descripción técnica de mi equipo
 
     
-|Edición         |------|   Windows 10 Pro                                          |
-|Version         |------|      2004                                                 |
-|Procesador      |------|Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz 2.20 GHz          |
-|RAM instalada   |------|8,00 GB                                                    |
-|Tipo de sistema |------|Sistema operativo de 64 bits, procesador basado en x64     |
-
-  
+|Edición |   Version |Procesador      |RAM instalada   |Tipo de sistema |
+|--------|-----------|----------------|----------------|----------------|
+| Windows 10 Pro|2004 |Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz 2.20 GHz|8,00 GB|Sistema operativo de 64 bits, procesador basado en x64|
 
 ## Enlaces
 * [Mi Github de la asignatura](https://github.com/aiglesiasd/LTAW-Practicas)
