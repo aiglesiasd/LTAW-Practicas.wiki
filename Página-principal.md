@@ -20,7 +20,7 @@
 * Bachiller Tecnologicos Veritas.
    * **Pozuelo de Alarcón, Madrid, España                2002-2017**
 ### **Formación Complementaria:**
-* * Idiomas:
+* Idiomas:
   * **Inglés: Nivel B2**
     Estancia en Sutton,Londres y Bray, Irlanda.
 * 2021-2022 **Profesor de clases particulares. Matemáticas, Física, Química**
