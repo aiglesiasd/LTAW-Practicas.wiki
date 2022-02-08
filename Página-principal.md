@@ -24,3 +24,7 @@
   * **Inglés: Nivel B2**
       * Estancia en Sutton,Londres y Bray, Irlanda.
 * 2021-2022 **Profesor de clases particulares. Matemáticas, Física, Química**
+
+## Descripción técnica de mi equipo
+## Enlaces
+## licencia
