@@ -16,7 +16,7 @@
 
 ### **Formación Académica:**
 * Estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia.Universidad Rey Juan Carlos.
-* **Madrid, España                                    2018-2021**
+   * **Madrid, España                                    2018-2021**
 * Bachiller Tecnologicos Veritas.
-* **Pozuelo de Alarcón, Madrid, España                2002-2017**
+   * **Pozuelo de Alarcón, Madrid, España                2002-2017**
 
