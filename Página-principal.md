@@ -27,4 +27,9 @@
 
 ## Descripción técnica de mi equipo
 ## Enlaces
+* [Mi Github de la asignatura](https://github.com/aiglesiasd/LTAW-Practicas)
+* [Ing.SAM](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+* [Horarios](https://gestion2.urjc.es/horarios/?paso=2)
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
 ## licencia
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/licencia.png)
