@@ -1,5 +1,3 @@
-Welcome to the LTAW-Practicas wiki!
-
 ![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Portada.JPG)
 ## Indice
 * CV
