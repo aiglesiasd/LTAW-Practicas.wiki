@@ -1,5 +1,5 @@
 ## Portada
-
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Portada.JPG)
 ## Indice
 * CV
 * Descripción técnica de mi equipo
