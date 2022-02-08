@@ -1,5 +1,5 @@
 
-[Página principal](https://github.com/aiglesiasd/LTAW-Practicas/wiki/P%C3%A1gina-principal)
+[Página principal](https://github.com/aiglesiasd/LTAW-Practicas/wiki/Wiki-LTAW)
 
 # Documentación de las prácticas:
 * [Práctica 0](https://github.com/aiglesiasd/LTAW-Practicas/tree/main/P0)
