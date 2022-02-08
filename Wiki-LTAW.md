@@ -1,4 +1,4 @@
-## Portada
+
 ![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Portada.JPG)
 ## Indice
 * CV
