@@ -37,4 +37,4 @@
 * [Horarios](https://gestion2.urjc.es/horarios/?paso=2)
 * [Universidad Rey Juan Carlos](https://www.urjc.es/)
 ## licencia
-![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/licencia.png)
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/S1/licencia.png)
