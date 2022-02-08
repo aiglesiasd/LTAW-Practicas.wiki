@@ -1,4 +1,4 @@
-![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/S1/Wiki/Portada.JPG)
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Wiki/Portada.JPG)
 ## Indice
 * CV
 * Descripción técnica de mi equipo
@@ -37,4 +37,4 @@
 * [Horarios](https://gestion2.urjc.es/horarios/?paso=2)
 * [Universidad Rey Juan Carlos](https://www.urjc.es/)
 ## licencia
-![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/S1/licencia.png)
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
