@@ -1,4 +1,4 @@
-![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/S1/Portada.JPG)
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/S1/Wiki/Portada.JPG)
 ## Indice
 * CV
 * Descripción técnica de mi equipo
