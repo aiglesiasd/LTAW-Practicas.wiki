@@ -17,10 +17,10 @@
 ### **Formación Académica:**
 * Estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia.Universidad Rey Juan Carlos.
    * **Madrid, España                                    2018-2022**
-* Bachiller Tecnologicos Veritas.
+* Bachiller Tecnológicos Veritas.
    * **Pozuelo de Alarcón, Madrid, España                2002-2017**
 ### **Formación Complementaria:**
 * Idiomas:
   * **Inglés: Nivel B2**
-    Estancia en Sutton,Londres y Bray, Irlanda.
+      * Estancia en Sutton,Londres y Bray, Irlanda.
 * 2021-2022 **Profesor de clases particulares. Matemáticas, Física, Química**
