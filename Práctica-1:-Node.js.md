@@ -9,3 +9,7 @@ El front-end de mi web ControlTec esta formado por 4 páginas html, de las cuale
 ## Mejoras
 En las especificaiones se especifica que la tienda ha de tener una página principal y cuatro productos como mínimo con sus correspondientes html. En mi tienda ControlTec se puede acceder a 3 tipos/categorias de productos, de los cuales cada uno tiene entre 5-7 productos.
 ## Manual de Usuario
+## Autor
+* [Alberto Iglesias](https://github.com/aiglesiasd/LTAW-Practicas)
+## licencia
+![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
