@@ -36,5 +36,7 @@
 * [Ing.SAM](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 * [Horarios](https://gestion2.urjc.es/horarios/?paso=2)
 * [Universidad Rey Juan Carlos](https://www.urjc.es/)
+## Autor
+* [Alberto Iglesias](https://github.com/aiglesiasd/LTAW-Practicas)
 ## licencia
 ![](https://github.com/aiglesiasd/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
