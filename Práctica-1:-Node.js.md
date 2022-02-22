@@ -7,7 +7,7 @@
 ## Front-end
 El front-end de mi web ControlTec esta formado por las siguientes 6 páginas html
 * La página Home de la tienda --> tienda.html
-* Una página de contacto $\rightarrow$ es $\rightarrow$ contacto.html
+* Una página de contacto $\rightarrow$ contacto.html
 * Una página de about us --> about.html
 * Una página de monitores-->monitores.html(en la cual encontrarás una serie de monitores)
 * Una página de monitores-->equipos.html(en la cual encontrarás una serie de equipos)
