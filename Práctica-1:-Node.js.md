@@ -9,7 +9,7 @@ El front-end de mi web ControlTec esta formado por las siguientes 6 páginas htm
 * La página Home de la tienda :arrow_right: tienda.html
 ![](https://github.com/aiglesiasd/LTAW-Practicas/blob/main/P0/Wiki/home.JPG)
 * Una página de contacto :arrow_right: contacto.html
-![](https://github.com/aiglesiasd/LTAW-Practicas/blob/main/P0/Wiki/contact.JPG){width ="60px"}{height="45px"}
+![](https://github.com/aiglesiasd/LTAW-Practicas/blob/main/P0/Wiki/contact.JPG){width='100px'}{height="45px"}
 * Una página de about us :arrow_right: about.html
 ![](https://github.com/aiglesiasd/LTAW-Practicas/blob/main/P0/Wiki/about.JPG)
 * Una página de monitores :arrow_right: monitores.html(en la cual encontrarás una serie de monitores)
