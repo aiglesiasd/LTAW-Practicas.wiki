@@ -17,7 +17,7 @@ El front-end de mi web ControlTec esta formado por las siguientes 6 páginas htm
 * Una página de escaneres :arrow_right: escaneres.html(en la cual encontrarás una serie de escaneres)
 También cuenta con 2 css, uno para la página principal y otro para el resto de páginas.
 ## Mejoras
-En las especificaiones se especifica que la tienda ha de tener una página principal y cuatro productos como mínimo con sus correspondientes html. En mi tienda ControlTec se puede acceder a 3 tipos/categorias de productos, de los cuales cada uno tiene entre 5-7 productos. Ademas, cuenta con una página html de información de contacto.
+Mi tienda cuenta 6 paginas html(home,aboutus,contact,monitores,equipos y escaneres),las páginas de equipos,monitores y escaneres cuentan con una variedad de 5-7 productos.
 ## Manual de Usuario
 ## Autor
 * [Alberto Iglesias](https://github.com/aiglesiasd/LTAW-Practicas)
