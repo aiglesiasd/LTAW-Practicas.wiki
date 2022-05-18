@@ -20,6 +20,24 @@ También cuenta con 2 css, uno para la página principal y otro para el resto de
 ## Mejoras
 Mi tienda cuenta 6 paginas html(home,aboutus,contact,monitores,equipos y escaneres),las páginas de equipos,monitores y escaneres cuentan con una variedad de 5-7 productos.
 ## Manual de Usuario
+Si introduces el comando en el terminal o en el explorador: "localhost:9090/tienda.html" el servidor de ControlTec te permite conectarte a la pagina principal.
+
+Una vez estes dentro de la página principal, tienes una barra en la parte superior donde puedes acceder facilmente a las siguientes páginas:
+
+* about --> sobre nosotros
+* contact --> como contactarnos y una ubicacion con conexión a maps
+* Home --> pagina principal en la que te encuentras
+* icono carrito --> para comprar
+
+Además, cuentas con tres iconos debajo de la barra ya mencionada, los cuales nos guiarán a las 3 páginas de tipos de productos:
+
+* Los que corresponden a monitores --> icono de monitores
+* Los que corresponden a equipos --> icono de equipos
+* Los que corresponden a escaneres --> icono de escaneres
+
+Por lo tanto, si pasas el raton por alguno de ellos, podrás observar un aumento del icono correspondiente, y si le pinchas te llevará a su página correspondiente.
+Después de meternos en la página de un tipo de productos, si quisieramos ir a otra página de otro tipo de productos, podríamos pinchar en el boton verde, en la barra negra superior, donde esta la palabra "Home", y ya desde ahi podríamos ir al tipo de producto requerido.
+
 ## Autor
 * [Alberto Iglesias](https://github.com/aiglesiasd/LTAW-Practicas)
 ## licencia
