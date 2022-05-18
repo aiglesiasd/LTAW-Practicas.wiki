@@ -2,12 +2,16 @@
 * Documentación Técnica
 * Manual de Usuario
 ## Documentación Técnica
+
 La tienda controlTec cuenta con una base de datos(json), en el que se almacenan los siguientes datos:
-* Usuarios
+* Usuarios:
+
 Aqui se muestran todos los usuarios que estan registrados en la tienda, los cuales son root, alberto y hasbulla.
-* Productos
+* Productos:
+
 Podemos observar todos los productos que corresponden solo a la pagina de monitores(6 productos).
-* Pedidos
+* Pedidos:
+
 Es un registro con los pedidos ralizados, asi podemos observar los siguientes campos relacionados con dicho pedido:
     * Nombre de usuario
     * Dirección de envio
