@@ -42,6 +42,7 @@ Serían las siguientes paginas:
 ## Manual de Usuario
 
 Si introduces el comando en el terminal o en el explorador: "localhost:9090/tienda.html" el servidor de ControlTec te permite conectarte a la pagina principal.
+
 Una vez estes dentro de la página principal, tienes una barra en la parte superior donde puedes acceder facilmente a las siguientes paginas:
 
 * about --> sobre nosotros
@@ -51,10 +52,12 @@ Una vez estes dentro de la página principal, tienes una barra en la parte super
 Si estas registrado en nuestra página web, cuando realices una compra te saldra un mensaje de bienvenido con tu correo, tu usuario, tarjeta, direccion y producto correspondiente.
 * login --> para registrarte en la página
 Si estas registrado en nuestra página web te saldra un mensaje de bienvenido con tu correo y tu usuario correspondiente.
+
 Además, cuentas con tres iconos debajo de la barra ya mencionada, los cuales nos guiarán a las 3 paginas de tipos de productos:
 * Los que corresponden a monitores --> icono de monitores
 * Los que corresponden a equipos --> icono de equipos
 * Los que corresponden a escaneres --> icono de escaneres
+
 Por lo tanto, si pasas el raton por alguno de ellos, estos se hacen mas grandes y si le pinchas te lleva a su página correspondiente.
 
 ## Autor
