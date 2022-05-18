@@ -17,9 +17,13 @@ Es un registro con los pedidos ralizados, asi podemos observar los siguientes ca
     * Dirección de envio
     * Numero de tarjeta
     * Y un producto
+
 #Front-end
+
 En la pagina controlTec, tenemos una pagina principal con 3 tipos de productos, y en cada tipo de producto podemos encontrar de 7 a 8 productos relacionados con dicho tipo:
+
 Serían las siguientes paginas:
+
 * Pagina principal --> tienda.html
 * monitores --> monitores.html
 * equipos --> ordenadoresSobremesa.html
@@ -34,9 +38,12 @@ Serían las siguientes paginas:
 * Rechazo a la hora de comprar por user no registrado -->nopermitido.html
 * estilos.css
 * tipos.css
+
 ## Manual de Usuario
+
 Si introduces el comando en el terminal o en el explorador: "localhost:9090/tienda.html" el servidor de ControlTec te permite conectarte a la pagina principal.
 Una vez estes dentro de la página principal, tienes una barra en la parte superior donde puedes acceder facilmente a las siguientes paginas:
+
 * about --> sobre nosotros
 * contact --> como contactarnos y una ubicacion con conexión a maps
 * Home --> pagina principal en la que te encuentras
@@ -49,6 +56,7 @@ Además, cuentas con tres iconos debajo de la barra ya mencionada, los cuales no
 * Los que corresponden a equipos --> icono de equipos
 * Los que corresponden a escaneres --> icono de escaneres
 Por lo tanto, si pasas el raton por alguno de ellos, estos se hacen mas grandes y si le pinchas te lleva a su página correspondiente.
+
 ## Autor
 * [Alberto Iglesias](https://github.com/aiglesiasd/LTAW-Practicas)
 ## licencia
