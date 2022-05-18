@@ -15,6 +15,7 @@ El front-end de mi web ControlTec esta formado por las siguientes 6 páginas htm
 * Una página de monitores :arrow_right: monitores.html(en la cual encontrarás una serie de monitores)
 * Una página de monitores :arrow_right: equipos.html(en la cual encontrarás una serie de equipos)
 * Una página de escaneres :arrow_right: escaneres.html(en la cual encontrarás una serie de escaneres)
+
 También cuenta con 2 css, uno para la página principal y otro para el resto de páginas.
 ## Mejoras
 Mi tienda cuenta 6 paginas html(home,aboutus,contact,monitores,equipos y escaneres),las páginas de equipos,monitores y escaneres cuentan con una variedad de 5-7 productos.
