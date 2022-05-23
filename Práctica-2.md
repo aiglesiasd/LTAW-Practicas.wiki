@@ -13,6 +13,7 @@ Podemos observar todos los productos que corresponden solo a la pagina de monito
 * Pedidos:
 
 Es un registro con los pedidos ralizados, asi podemos observar los siguientes campos relacionados con dicho pedido:
+
     * Nombre de usuario
     * Dirección de envio
     * Numero de tarjeta
