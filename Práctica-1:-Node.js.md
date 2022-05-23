@@ -25,10 +25,10 @@ También cuenta con 2 css, uno para la página principal y otro para el resto de
 ## Mejoras
 Mi tienda cuenta 6 paginas html(home,aboutus,contact,monitores,equipos y escaneres),las páginas de equipos,monitores y escaneres cuentan con una variedad de 5-7 productos.
 ## Manual de Usuario
-# Primer paso:
+### Primer paso:
 
 Con los archivos de mi práctica ya descargados podemos introducir el comando en el terminal "node tienda.js", dentro de la carpeta donde se encuentra el archivo.
-# Segundo paso: 
+### Segundo paso: 
 
  Ejecutar en el explorador el comando: "localhost:9090/tienda.html" y el servidor de ControlTec te permite conectarte a la página principal.
 
