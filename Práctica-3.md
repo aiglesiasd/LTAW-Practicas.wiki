@@ -12,7 +12,8 @@ El servidor resonde a la siguiente lista de comandos:(contestando solo al que so
 
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpreta como un comando y lo procesa.
 El resto de mensjaes que no sean comandos sí los re-envia a los participantes del chat
-`
+``
+
 //-- Cargar las dependencias
 const socket = require('socket.io');
 const http = require('http');
@@ -89,7 +90,8 @@ socket.on("message", (msg)=> {
 //-- ¡Que empiecen los juegos de los WebSockets!
 server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
-`
+
+``
 ## Manual de Usuario
 ### Primer paso:
 Realizar los comandos necesarios de npm(descargas): npm i websocket, npm i socket, npm i express y npm i colors.
