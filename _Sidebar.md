@@ -7,4 +7,4 @@
 * [Práctica 2](https://github.com/aiglesiasd/LTAW-Practicas/wiki/Práctica-2)
 * [Práctica 3](https://github.com/aiglesiasd/LTAW-Practicas/wiki/Práctica-3)
 * [Práctica 4](https://github.com/aiglesiasd/LTAW-Practicas/wiki/Práctica-4)
-* [Práctica 5](https://github.com/aiglesiasd/LTAW-Practicas/tree/main/P5)
+
