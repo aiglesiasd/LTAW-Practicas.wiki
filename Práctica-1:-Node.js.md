@@ -9,7 +9,12 @@ El front-end de mi web ControlTec esta formado por las siguientes 6 páginas htm
 * La página Home de la tienda :arrow_right: tienda.html
 <img height="350" src="https://github.com/aiglesiasd/LTAW-Practicas/blob/main/P0/Wiki/home.JPG" width="550"/>
 
+En la anterior imagen cuentas con tres iconos debajo de la barra negra, los cuales nos guiarán a las 3 paginas de tipos de productos:
 
+    Los que corresponden a monitores --> icono de monitores
+    Los que corresponden a equipos --> icono de equipos
+    Los que corresponden a escaneres --> icono de escaneres
+Por lo tanto, si pasas el raton por alguno de ellos, estos se hacen mas grandes y si le pinchas te lleva a su página correspondiente.
 * Una página de contacto :arrow_right: contacto.html
 * Una página de about us :arrow_right: about.html
 * Una página de monitores :arrow_right: monitores.html(en la cual encontrarás una serie de monitores)
@@ -35,7 +40,7 @@ Además, cuentas con tres iconos debajo de la barra ya mencionada, los cuales no
 * Los que corresponden a equipos --> icono de equipos
 * Los que corresponden a escaneres --> icono de escaneres
 
-Por lo tanto, si pasas el raton por alguno de ellos, podrás observar un aumento del icono correspondiente, y si le pinchas te llevará a su página correspondiente.
+Por lo tanto, si pasas el ratón por alguno de ellos, podrás observar un aumento del icono correspondiente, y si le pinchas te llevará a su página.
 Después de meternos en la página de un tipo de productos, si quisieramos ir a otra página de otro tipo de productos, podríamos pinchar en el boton verde, en la barra negra superior, donde esta la palabra "Home", y ya desde ahi podríamos ir al tipo de producto requerido.
 
 ## Autor
