@@ -18,7 +18,7 @@ Es un registro con los pedidos ralizados, asi podemos observar los siguientes ca
     * Numero de tarjeta
     * Y un producto
 
-#Front-end
+# Front-end
 
 En la pagina controlTec, tenemos una pagina principal con 3 tipos de productos, y en cada tipo de producto podemos encontrar de 7 a 8 productos relacionados con dicho tipo:
 
