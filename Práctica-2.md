@@ -41,7 +41,12 @@ Serían las siguientes paginas:
 
 ## Manual de Usuario
 
-Si introduces el comando en el terminal o en el explorador: "localhost:9090/tienda.html" el servidor de ControlTec te permite conectarte a la pagina principal.
+# Primer paso:
+
+Con los archivos de mi práctica ya descargados podemos introducir el comando en el terminal "node tienda.js", dentro de la carpeta donde se encuentra el archivo.
+# Segundo paso: 
+
+Ejecutar en el explorador el comando: "localhost:9090/tienda.html" y el servidor de ControlTec te permite conectarte a la página principal.
 
 Una vez estes dentro de la página principal, tienes una barra en la parte superior donde puedes acceder facilmente a las siguientes paginas:
 
