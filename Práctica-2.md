@@ -21,9 +21,9 @@ Es un registro con los pedidos ralizados, asi podemos observar los siguientes ca
 
 # Front-end
 
-En la pagina controlTec, tenemos una pagina principal con 3 tipos de productos, y en cada tipo de producto podemos encontrar de 7 a 8 productos relacionados con dicho tipo:
+En la página controlTec, tenemos una página principal con 3 tipos de productos, y en cada tipo de producto podemos encontrar de 7 a 8 productos relacionados con dicho tipo:
 
-Serían las siguientes paginas:
+Serían las siguientes páginas:
 
 * Pagina principal --> tienda.html
 * monitores --> monitores.html
@@ -55,9 +55,9 @@ Una vez estes dentro de la página principal, tienes una barra en la parte super
 * contact --> como contactarnos y una ubicacion con conexión a maps
 * Home --> pagina principal en la que te encuentras
 * icono carrito --> para comprar
-Si estas registrado en nuestra página web, cuando realices una compra te saldra un mensaje de bienvenido con tu correo, tu usuario, tarjeta, direccion y producto correspondiente.
+Si estas registrado en nuestra página web, cuando realices una compra te saldrá un mensaje de bienvenido con tu correo, tu usuario, tarjeta, dirección y producto correspondiente.
 * login --> para registrarte en la página
-Si estas registrado en nuestra página web te saldra un mensaje de bienvenido con tu correo y tu usuario correspondiente.
+Si estas registrado en nuestra página web te saldrá un mensaje de bienvenido con tu correo y tu usuario correspondiente.
 
 Además, cuentas con tres iconos debajo de la barra ya mencionada, los cuales nos guiarán a las 3 paginas de tipos de productos:
 * Los que corresponden a monitores --> icono de monitores
